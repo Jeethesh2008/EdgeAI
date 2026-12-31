@@ -1,0 +1,6 @@
+{
+  "name": "Edge-AI Acoustic Monitor",
+  "description": "Real-time IoT analytics dashboard for Edge-AI powered acoustic anomaly detection and environmental monitoring (ESP32 + TinyML + MQTT).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
